@@ -1,90 +1,42 @@
 # Hi, I'm Rehima Kemal 👋
 
-MSc Student in Data Science | Research Assistant | Founder of ScholarMatched
+MSc Student in Data Science | Researcher | Founder of ScholarMatched
 
-I am a data science researcher interested in understanding how artificial intelligence can become more interpretable, reliable, and human-centred.
-
-My work brings together machine learning, statistical modelling, and human understanding, with a particular interest in bridging the gap between computational intelligence and real-world decision-making.
+I'm interested in understanding how intelligent systems learn, reason, and become more trustworthy. My work lies at the intersection of artificial intelligence, statistical learning, and human cognition.
 
 ## Research Interests
 
-- Explainable and Trustworthy AI
-- Machine Learning and Statistical Modelling
+- Explainable & Trustworthy AI
+- Machine Learning & Statistical Modelling
+- Agentic AI & Intelligent Data Systems
 - Human-AI Interaction
-- Natural Language Processing
-- Data Visualization and Human Cognition
-- AI for Social Impact
 
 ## Current Research
 
-| Research Area | Focus |
-|---|---|
-| Explainable AI in Medical Imaging | Evaluating the reliability and trustworthiness of AI explanations |
-| Data Visualization and Human Understanding | Investigating how visualization characteristics influence human interpretation |
-| Audiovisual Probability Interpretation | Modelling individual differences in multimodal information processing |
+- **Explainable AI in Medical Imaging** — Evaluating the reliability of AI explanations.
+- **Data Visualization & Human Cognition** — Investigating how visualization complexity influences human understanding.
+- **Audiovisual Probability Interpretation** — Modelling individual differences in information processing.
 
 ## Education
 
-- **MSc in Analytics and Data Science for Economics and Management**  
-  University of Brescia, Italy | 2026 – Present
+- **MSc in Analytics and Data Science** — University of Brescia, Italy
+- **BSc (Hons) in Computer Science (Data Science)** — First Class Honours, 3.76/4.00
 
-- **BSc (Hons) in Computer Science – Data Science**  
-  Albukhary International University, Malaysia | 2022 – 2025  
-  First Class Honours | CGPA: 3.76/4.00
+## Beyond Research
 
-## Selected Projects
+Founder of [ScholarMatched](https://scholarmatched.com), a data-driven scholarship matching platform reaching 5,000+ users across 70+ countries.
 
-### ScholarMatched
+## Recognition
 
-Founder of an international scholarship matching platform designed to make educational opportunities more accessible.
+- Invest Your Talent in Italy Scholar
+- Best Presenter Award — ICMCTC 2025
 
-The platform connects students with relevant scholarship opportunities through personalized, data-driven matching.
+## Connect
 
-- 5,000+ users across 70+ countries
-- Personalized scholarship recommendations
-- Data-driven eligibility and matching systems
+[LinkedIn](https://www.linkedin.com/in/rehima-kemal-1530a7307/) · [Email](mailto:rehimakemal224@gmail.com)
 
-[Visit ScholarMatched](https://scholarmatched.com)
+Open to research collaborations and opportunities.
 
-### Pediatric Echocardiography
-
-Advanced Ejection Fraction Prediction in Pediatric Echocardiograms Using Deep Learning.
-
-Exploring CNN-LSTM architectures for estimating cardiac ejection fraction from echocardiographic data.
-
-## Technical Expertise
-
-**Research & Data Science**
-
-Python · Pandas · NumPy · Scikit-learn · TensorFlow · Statistical Analysis · Jupyter
-
-**Databases & Analytics**
-
-SQL · PostgreSQL · MySQL · Supabase · Power BI
-
-**Software Development**
-
-JavaScript · TypeScript · React · Next.js · Git · Linux
-
-## Awards & Recognition
-
-- Invest Your Talent in Italy Scholarship Recipient
-- Best Presenter Award – ICMCTC 2025
-- First Class Honours
-- Dean's List
-
-## Research Philosophy
-
-I believe that building intelligent systems is only part of the challenge. Understanding their behaviour, evaluating their reliability, and ensuring their meaningful impact are equally important.
-
-Beyond research and technology, I enjoy photography and exploring different cultures.
-
-## Let's Connect
-
-- [LinkedIn](https://www.linkedin.com/in/rehima-kemal-1530a7307/)
-- [Email](mailto:rehimakemal224@gmail.com)
-
-Open to research collaborations and opportunities in AI, machine learning, and data science.
 
 
 
