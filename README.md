@@ -20,11 +20,11 @@ I'm interested in understanding how intelligent systems learn, reason, and becom
 ## Education
 
 - **MSc in Analytics and Data Science** — University of Brescia, Italy
-- **BSc (Hons) in Computer Science (Data Science)** — First Class Honours, 3.76/4.00
+- **BSc (Hons) in Computer Science (Data Science)** 
 
 ## Beyond Research
 
-Founder of [ScholarMatched](https://scholarmatched.com), a data-driven scholarship matching platform reaching 5,000+ users across 70+ countries.
+Founder of [ScholarMatched](https://scholarmatched.com), a data-driven scholarship matching platform.
 
 ## Recognition
 
