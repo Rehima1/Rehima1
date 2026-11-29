@@ -1,44 +1,90 @@
-### Hi there 👋 I am Rehima!
+# Hi, I'm Rehima Kemal 👋
 
-- 💬 Let’s chat via [Linkedin]([https://your-link-here.com](https://www.linkedin.com/in/rehima-kemal-1530a7307/))
-- 📬 How to reach me: [rehimakemal224@gmail.com](mailto:rehimakemal224@gmail.com)
-- 😄 Pronouns: she/her
-- 🎤 Ask me about my latest project 
-- 📸 Fun fact: I'm a photographer in my spare time
-- ![Profile views](https://komarev.com/ghpvc/?username=Rehima1&label=Profile%20views&color=blue&style=flat)
+MSc Student in Data Science | Research Assistant | Founder of ScholarMatched
 
+I am a data science researcher interested in understanding how artificial intelligence can become more interpretable, reliable, and human-centred.
 
-## 🛠️ Languages and Frameworks
+My work brings together machine learning, statistical modelling, and human understanding, with a particular interest in bridging the gap between computational intelligence and real-world decision-making.
 
-<img src="https://img.icons8.com/color/48/000000/python.png" width="40"/> <img src="https://img.icons8.com/color/48/000000/javascript.png" width="40"/> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" width="40"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" alt="Anaconda" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
+## Research Interests
 
+- Explainable and Trustworthy AI
+- Machine Learning and Statistical Modelling
+- Human-AI Interaction
+- Natural Language Processing
+- Data Visualization and Human Cognition
+- AI for Social Impact
 
+## Current Research
 
-## 🛠️ Platforms and Tools
+| Research Area | Focus |
+|---|---|
+| Explainable AI in Medical Imaging | Evaluating the reliability and trustworthiness of AI explanations |
+| Data Visualization and Human Understanding | Investigating how visualization characteristics influence human interpretation |
+| Audiovisual Probability Interpretation | Modelling individual differences in multimodal information processing |
 
-<img src="https://img.icons8.com/color/48/000000/github.png" width="40"/> <img src="https://img.icons8.com/color/48/000000/linux.png" width="40"/> <img src="https://img.icons8.com/color/48/000000/mysql-logo.png" width="40"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="VS Code" width="40" height="40"/> <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="40" height="40"/> 
- <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" width="40" height="40"/>
+## Education
 
-## 📊 GitHub Stats
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rehima1&layout=compact&theme=dark" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Rehima1&show_icons=true&theme=dark" alt="GitHub Stats" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rehima1&theme=dark" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
+- **MSc in Analytics and Data Science for Economics and Management**  
+  University of Brescia, Italy | 2026 – Present
 
+- **BSc (Hons) in Computer Science – Data Science**  
+  Albukhary International University, Malaysia | 2022 – 2025  
+  First Class Honours | CGPA: 3.76/4.00
 
+## Selected Projects
 
+### ScholarMatched
 
+Founder of an international scholarship matching platform designed to make educational opportunities more accessible.
+
+The platform connects students with relevant scholarship opportunities through personalized, data-driven matching.
+
+- 5,000+ users across 70+ countries
+- Personalized scholarship recommendations
+- Data-driven eligibility and matching systems
+
+[Visit ScholarMatched](https://scholarmatched.com)
+
+### Pediatric Echocardiography
+
+Advanced Ejection Fraction Prediction in Pediatric Echocardiograms Using Deep Learning.
+
+Exploring CNN-LSTM architectures for estimating cardiac ejection fraction from echocardiographic data.
+
+## Technical Expertise
+
+**Research & Data Science**
+
+Python · Pandas · NumPy · Scikit-learn · TensorFlow · Statistical Analysis · Jupyter
+
+**Databases & Analytics**
+
+SQL · PostgreSQL · MySQL · Supabase · Power BI
+
+**Software Development**
+
+JavaScript · TypeScript · React · Next.js · Git · Linux
+
+## Awards & Recognition
+
+- Invest Your Talent in Italy Scholarship Recipient
+- Best Presenter Award – ICMCTC 2025
+- First Class Honours
+- Dean's List
+
+## Research Philosophy
+
+I believe that building intelligent systems is only part of the challenge. Understanding their behaviour, evaluating their reliability, and ensuring their meaningful impact are equally important.
+
+Beyond research and technology, I enjoy photography and exploring different cultures.
+
+## Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/rehima-kemal-1530a7307/)
+- [Email](mailto:rehimakemal224@gmail.com)
+
+Open to research collaborations and opportunities in AI, machine learning, and data science.
 
 
 
